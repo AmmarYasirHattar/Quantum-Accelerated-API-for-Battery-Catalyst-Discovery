@@ -1,0 +1,11 @@
+services:
+  quantum-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: quantum-accelerated-api
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
